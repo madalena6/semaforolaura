@@ -1,0 +1,16 @@
+body {
+  background-image: url("imagenss/fundo.png");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+h1 {
+  text-shadow: 2px 2px 5px rgba(29, 106, 222, 0.7);
+}
+
+.semaforo {
+  width: 250px;
+  height: auto;
+  padding: 10px;
+}
